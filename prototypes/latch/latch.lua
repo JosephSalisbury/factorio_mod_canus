@@ -1,0 +1,6 @@
+require("entity")
+require("item")
+require("recipe")
+require("signals")
+require("style")
+require("technology")

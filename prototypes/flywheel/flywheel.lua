@@ -1,0 +1,6 @@
+require("entity")
+require("item")
+require("module_category")
+require("recipe")
+require("recipe_category")
+require("technology")

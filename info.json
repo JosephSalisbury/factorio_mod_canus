@@ -1,0 +1,9 @@
+{
+  "name": "canus",
+  "version": "0.1.0",
+  "title": "Canus",
+  "author": "Joseph Salisbury",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1", "space-age", "PlanetsLib >= 2.5"]
+}
+
