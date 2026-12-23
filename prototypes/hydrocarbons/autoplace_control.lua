@@ -5,6 +5,8 @@ local autoplace_control = {
 
     category = "resource",
     order = "b-z",
+
+    richness = true,
 }
 
 data:extend({ autoplace_control })

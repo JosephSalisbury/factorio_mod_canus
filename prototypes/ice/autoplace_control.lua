@@ -1,7 +1,7 @@
 local autoplace_control = {
     type = "autoplace-control",
     name = "ice",
-    localised_name = { "", "[entity=canus-ice] ", { "entity-name.canus-ice" } },
+    localised_name = { "", "[entity=ice] ", { "entity-name.ice" } },
     
     category = "resource",
     order = "c-z",

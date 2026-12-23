@@ -1,0 +1,1 @@
+require("autoplace_control")
