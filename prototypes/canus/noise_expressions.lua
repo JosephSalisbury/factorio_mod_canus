@@ -119,7 +119,7 @@ local crater_stone_richness = {
     type = "noise-expression",
     name = "canus_crater_stone_richness",
 
-    expression = "control:stone:richness * total / (2.618 * canus_crater_stone_radius * canus_crater_stone_radius)\z
+    expression = "control:canus_stone:richness * total / (2.618 * canus_crater_stone_radius * canus_crater_stone_radius)\z
         * (0.5 + clamp(canus_crater_stone / canus_crater_stone_radius, 0, 1))",
 
     local_expressions = {
@@ -445,7 +445,7 @@ local stone_probability = {
     type = "noise-expression",
     name = "canus_stone_probability",
 
-    expression = "(control:stone:size > 0) * max(\z
+    expression = "(control:canus_stone:size > 0) * max(\z
         (canus_stone_spots > 0) * (canus_biome_outcroppings_rock > 0),\z
         canus_crater_stone > 0)",
 }
@@ -458,7 +458,7 @@ local stone_richness = {
 
     expression = "if(canus_crater_stone > 0,\z
         canus_crater_stone_richness,\z
-        control:stone:richness * (100 + min(canus_stone_spots, 300)))",
+        control:canus_stone:richness * (100 + min(canus_stone_spots, 300)))",
 }
 
 data:extend({ stone_richness })

@@ -30,3 +30,9 @@ if not present then
         change = 0.1,
     })
 end
+
+local scrap_order = data.raw["autoplace-control"]["scrap"].order
+data.raw["autoplace-control"]["ice"].order = scrap_order .. "-a"
+data.raw["autoplace-control"]["canus_stone"].order = scrap_order .. "-b"
+data.raw["autoplace-control"]["canus_tar"].order = scrap_order .. "-c"
+data.raw["autoplace-control"]["canus_hydrocarbon"].order = scrap_order .. "-d"

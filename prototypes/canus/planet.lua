@@ -41,7 +41,7 @@ planet.map_gen_settings = {
         canus_hydrocarbon = {},
         canus_tar = {},
         ice = {},
-        stone = {},
+        canus_stone = {},
     },
     autoplace_settings = {
         tile = {
