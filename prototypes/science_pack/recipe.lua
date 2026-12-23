@@ -12,6 +12,14 @@ local family = recipe_family.make_family({
     min_level = 3,
     
     energy_required = 4,
+
+    surface_conditions = {
+        {
+            property = "pressure",
+            min = 50,
+            max = 50,
+        },
+    },
     
     ingredients = {
         { type = "fluid", name = "canus-hydrocarbons", amount = 25 },

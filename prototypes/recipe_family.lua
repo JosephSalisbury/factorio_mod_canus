@@ -55,6 +55,7 @@ local function make_family(family)
             enabled = false,
             
             energy_required = family.energy_required,
+            surface_conditions = family.surface_conditions,
             allow_productivity = true,
             
             crafting_machine_tint = TINTS[family.name] or error("recipe-tints.lua has no tint for family '" .. family.name .. "'"),
