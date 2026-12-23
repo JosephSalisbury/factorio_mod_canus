@@ -68,6 +68,8 @@ planet.map_gen_settings = {
     property_expression_names = {
         cliff_elevation = "canus_cliff_elevation",
         cliffiness = "canus_cliffiness",
+        ["entity:stone:probability"] = "canus_stone_probability",
+        ["entity:stone:richness"] = "canus_stone_richness",
     },
 }
 
