@@ -1,6 +1,18 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.2.0
+Date: 2026-12-23
+  Minor Features:
+    - Add separate stone slider for Canus.
+    - Add slider for hydrocarbon richness.
+    - Use PlanetsLib helper for thruster productivity technology.
+  Bugfixes:
+    - Fix stone placement.
+    - Fix ice naming on terrain generation page.
+    - Fix resource order on terrain generation page.
+    - Fix surface conditions for hydrocarbons, hydrocarbon science pack, flywheel, and pumpjack.
+    - Fix ice freezing productivity loop.
+---------------------------------------------------------------------------------------------------
 Version: 0.1.1
 Date: 2026-12-12
   Minor Features:
     - Add thumbnail.
-
