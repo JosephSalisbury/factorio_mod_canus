@@ -14,7 +14,7 @@ local ice_recipe = {
     energy_required = 2,
     
     ingredients = {
-        { type = "fluid", name = "water", amount = 20 },
+        { type = "fluid", name = "water", amount = 80 },
     },
     results = {
         { type = "item", name = "ice", amount = 1 },
