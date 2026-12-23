@@ -13,12 +13,9 @@ local recipe = {
 
     surface_conditions = {
         {
-            property = "gravity",
-            max = 2
-        },
-        {
             property = "pressure",
-            max = 100,
+            min = 50,
+            max = 50,
         },
     },
 
